@@ -1,0 +1,28 @@
+{
+  "name": "@phoenixaihub/opensre",
+  "version": "0.1.0",
+  "description": "AI SRE agent framework for incident triage, runbook automation, and safety-first operations",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": { "opensre": "dist/cli.js" },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --experimental-vm-modules node_modules/.bin/vitest run",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["sre", "incident-response", "runbook", "automation", "mcp", "ai-agent", "pagerduty", "datadog"],
+  "author": "Phoenix AI Hub",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/phoenix-assistant/opensre-agent-toolkit.git" },
+  "files": ["dist", "README.md"],
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "^3.1.0",
+    "@types/node": "^22.0.0"
+  }
+}
